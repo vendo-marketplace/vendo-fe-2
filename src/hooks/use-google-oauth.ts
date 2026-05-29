@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
-import { usePathname, useRouter, useSearchParams } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 
 import { authApi } from '@/api/auth';
 import { paths } from '@/paths';
@@ -13,15 +13,13 @@ import toast from 'react-hot-toast';
 export function useGoogleOAuth() {
   const router = useRouter();
   const pathname = usePathname();
-  const searchParams = useSearchParams();
-
   const googleAuthMutation = useMutation({
     mutationFn: (idToken: string) => authApi.googleAuth({ idToken }),
     onSuccess: (response) => {
       setAuthTokens(response.data['access-token'], response.data['refresh-token']);
 
       toast.success('Вхід успішний!');
-      const returnUrl = searchParams.get('returnUrl') || paths.dashboard;
+      const returnUrl = new URLSearchParams(window.location.search).get('returnUrl') || paths.dashboard;
       router.replace(returnUrl);
     },
     onError: (error: unknown) => {

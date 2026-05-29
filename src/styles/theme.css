@@ -120,6 +120,8 @@
   --color-border:     var(--color-neutral-200);
   --color-input:      var(--color-neutral-200);
   --color-ring:       var(--color-brand-500);
+  --color-text-heading: var(--color-neutral-900);
+  --color-text-body:    var(--color-neutral-600);
 
   --color-card:       #ffffff;
   --color-card-fg:    var(--color-neutral-900);
