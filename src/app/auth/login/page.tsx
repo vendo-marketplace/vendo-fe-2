@@ -4,9 +4,13 @@ import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { Form, Formik } from 'formik';
 
+import { authApi } from '@/api/auth';
 import { GoogleAuthButton } from '@/features/auth-page/google-auth-button';
 import { paths } from '@/paths';
 import { Button, Input, Label, PasswordInput, Tabs } from '@/shared/ui';
+import { setAuthTokens } from '@/utils/auth-helpers';
+import { handleApiError } from '@/utils/error-handler';
+import toast from 'react-hot-toast';
 
 interface LoginFormValues {
   email: string;
@@ -45,7 +49,16 @@ export default function LoginPage() {
           email: '',
           password: '',
         }}
-        onSubmit={() => {}}
+        onSubmit={async (values) => {
+          try {
+            const response = await authApi.signIn(values);
+            setAuthTokens(response.data['access-token'], response.data['refresh-token']);
+            toast.success('Вхід успішний!');
+            router.replace(paths.dashboard);
+          } catch (error) {
+            handleApiError(error);
+          }
+        }}
       >
         {({ isSubmitting }) => (
           <Form className="flex flex-col">

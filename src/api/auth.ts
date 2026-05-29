@@ -1,5 +1,5 @@
 import { API, API_URL } from '@/common/constants/api';
-import type { AuthResponse, GoogleAuthRequest } from '@/types';
+import type { AuthRequest, AuthResponse, GoogleAuthRequest } from '@/types';
 
 type ApiResponse<T> = { data: T };
 
@@ -15,11 +15,16 @@ async function postJson<TBody, TData>(path: string, body: TBody): Promise<ApiRes
     throw { response: { data: payload } };
   }
 
-  const data = (await res.json()) as TData;
+  const rawBody = (await res.text()).trim();
+  const data = (rawBody ? JSON.parse(rawBody) : undefined) as TData;
   return { data };
 }
 
 export const authApi = {
+  signIn: (body: AuthRequest) => postJson<AuthRequest, AuthResponse>(API.auth.signIn, body),
+
+  signUp: (body: AuthRequest) => postJson<AuthRequest, void>(API.auth.signUp, body),
+
   googleAuth: (body: GoogleAuthRequest) =>
     postJson<GoogleAuthRequest, AuthResponse>(API.auth.google, body),
 };

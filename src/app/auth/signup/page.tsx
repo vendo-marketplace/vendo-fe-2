@@ -4,9 +4,12 @@ import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { Form, Formik } from 'formik';
 
+import { authApi } from '@/api/auth';
 import { GoogleAuthButton } from '@/features/auth-page/google-auth-button';
 import { paths } from '@/paths';
 import { Button, Checkbox, Input, Label, PasswordInput, Tabs } from '@/shared/ui';
+import { handleApiError } from '@/utils/error-handler';
+import toast from 'react-hot-toast';
 
 interface SignupFormValues {
   email: string;
@@ -49,7 +52,19 @@ export default function SignupPage() {
           password: '',
           agreeToTerms: false,
         }}
-        onSubmit={() => {}}
+        onSubmit={async (values) => {
+          try {
+            await authApi.signUp({
+              email: values.email,
+              password: values.password,
+            });
+
+            toast.success('Реєстрація успішна!');
+            router.push(paths.auth.login);
+          } catch (error) {
+            handleApiError(error);
+          }
+        }}
       >
         {({ isSubmitting, values, setFieldValue }) => (
           <Form className="flex flex-col">
