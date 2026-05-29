@@ -1,0 +1,8 @@
+.next
+out
+build
+node_modules
+public
+*.woff2
+*.woff
+package-lock.json
