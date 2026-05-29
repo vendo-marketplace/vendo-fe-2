@@ -1,0 +1,16 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search"
+  },
+  "home": {
+    "title": "Welcome to Vendo",
+    "subtitle": "Find the best products"
+  }
+}

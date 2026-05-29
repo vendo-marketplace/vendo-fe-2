@@ -9,7 +9,7 @@ COPY package*.json ./
 
 RUN npm install
 
-COPY . .
+COPY ../../Desktop/vendo-fe-222177679134 .
 
 RUN npm run build
 

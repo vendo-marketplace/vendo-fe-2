@@ -1,0 +1,189 @@
+/*
+ * Tailwind v4 theme — replaces tailwind.config.ts
+ * Docs: https://tailwindcss.com/docs/configuration
+ *
+ * Each variable maps directly to a utility class:
+ *   --color-brand-500 → bg-brand-500, text-brand-500 …
+ *   --radius-md       → rounded-md
+ *   --shadow-card     → shadow-card
+ */
+
+@theme inline {
+  --font-sans: var(--font-mazzard), ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme {
+
+  /* ── Fonts ─────────────────────────────────────────────────────────────── */
+  --font-mono: ui-monospace, monospace;
+
+  /* ── Brand ─────────────────────────────────────────────────────────────── */
+  --color-brand-50:  #E0F6FF;
+  --color-brand-100: #B7EAFF;
+  --color-brand-200: #93DBFF;
+  --color-brand-300: #68C6FF;
+  --color-brand-400: #30A6FF;
+  --color-brand-500: #2881FF;
+  --color-brand-600: #1055FF;
+  --color-brand-700: #0449E8;
+  --color-brand-800: #0F3B8E;
+  --color-brand-900: #133765;
+  --color-brand-950: #11235A;
+
+  /* ── Sky ───────────────────────────────────────────────────────────────── */
+  --color-sky-50:  #F0F5FF;
+  --color-sky-100: #E0F2FF;
+  --color-sky-200: #BAE6FD;
+  --color-sky-300: #70D3FC;
+  --color-sky-400: #38BDF8;
+  --color-sky-500: #0EA5E9;
+  --color-sky-600: #0284C7;
+  --color-sky-700: #036941;
+  --color-sky-800: #075985;
+  --color-sky-900: #0C4A6E;
+  --color-sky-950: #082F49;
+
+  /* ── Purple ────────────────────────────────────────────────────────────── */
+  --color-purple-50:  #F9F5FF;
+  --color-purple-100: #F3E7FF;
+  --color-purple-200: #E8D4FF;
+  --color-purple-300: #D392FF;
+  --color-purple-400: #BB67FF;
+  --color-purple-500: #9D51F8;
+  --color-purple-600: #8B62EF;
+  --color-purple-700: #721ED2;
+  --color-purple-800: #621EA8;
+  --color-purple-900: #4B019A;
+  --color-purple-950: #350568;
+
+  /* ── Neutral ───────────────────────────────────────────────────────────── */
+  --color-neutral-50:  #FFFFFF;
+  --color-neutral-100: #FAFAFA;
+  --color-neutral-200: #DCDCCC;
+  --color-neutral-300: #ADADAD;
+  --color-neutral-400: #888898;
+  --color-neutral-500: #7C7C7C;
+  --color-neutral-600: #606565;
+  --color-neutral-700: #525252;
+  --color-neutral-800: #464646;
+  --color-neutral-900: #3D3D3D;
+  --color-neutral-950: #282929;
+
+  /* ── Red ───────────────────────────────────────────────────────────────── */
+  --color-red-50:  #FFF1F1;
+  --color-red-100: #FFD0D0;
+  --color-red-200: #FFC4C5;
+  --color-red-300: #FFA9A0;
+  --color-red-400: #FF6164;
+  --color-red-500: #FF2F34;
+  --color-red-600: #EF0D12;
+  --color-red-700: #CC0D00;
+  --color-red-800: #A80D0F;
+  --color-red-900: #8B1114;
+  --color-red-950: #4C0305;
+
+  /* ── Orange ────────────────────────────────────────────────────────────── */
+  --color-orange-50:  #FFF4EC;
+  --color-orange-100: #FFE4D3;
+  --color-orange-200: #FFE5A6;
+  --color-orange-300: #FFD16D;
+  --color-orange-400: #FFB132;
+  --color-orange-500: #FF9B0A;
+  --color-orange-600: #E47D00;
+  --color-orange-700: #CC5D02;
+  --color-orange-800: #A14B08;
+  --color-orange-900: #823D0C;
+  --color-orange-950: #461C04;
+
+  /* ── Green ─────────────────────────────────────────────────────────────── */
+  --color-green-50:  #F4FFE4;
+  --color-green-100: #E5FFCA;
+  --color-green-200: #CCFF9D;
+  --color-green-300: #A0FF50;
+  --color-green-400: #B8EF1D;
+  --color-green-500: #85E500;
+  --color-green-600: #64C830;
+  --color-green-700: #388F20;
+  --color-green-800: #306D07;
+  --color-green-900: #2A5D08;
+  --color-green-950: #122400;
+
+  /* ── Semantic aliases ──────────────────────────────────────────────────── */
+  --color-primary:      var(--color-brand-600);
+  --color-primary-fg:   #ffffff;
+  --color-primary-hover:var(--color-brand-700);
+
+  --color-background: #ffffff;
+  --color-foreground: var(--color-neutral-900);
+  --color-muted:      var(--color-neutral-100);
+  --color-muted-fg:   var(--color-neutral-500);
+  --color-border:     var(--color-neutral-200);
+  --color-input:      var(--color-neutral-200);
+  --color-ring:       var(--color-brand-500);
+
+  --color-card:       #ffffff;
+  --color-card-fg:    var(--color-neutral-900);
+
+  --color-success:    var(--color-green-500);
+  --color-success-fg: #ffffff;
+  --color-warning:    var(--color-orange-500);
+  --color-warning-fg: #ffffff;
+  --color-error:      var(--color-red-500);
+  --color-error-fg:   #ffffff;
+  --color-info:       var(--color-sky-500);
+  --color-info-fg:    #ffffff;
+
+  /* ── Border radius ─────────────────────────────────────────────────────── */
+  --radius-xs:   0.125rem;
+  --radius-sm:   0.25rem;
+  --radius-md:   0.375rem;
+  --radius-lg:   0.5rem;
+  --radius-xl:   0.75rem;
+  --radius-2xl:  1rem;
+  --radius-3xl:  1.5rem;
+  --radius-full: 9999px;
+
+  /* ── Shadows ───────────────────────────────────────────────────────────── */
+  --shadow-card:   0 1px 3px 0 rgb(0 0 0 / .08), 0 1px 2px -1px rgb(0 0 0 / .06);
+  --shadow-raised: 0 4px 12px -2px rgb(0 0 0 / .12), 0 2px 6px -2px rgb(0 0 0 / .08);
+  --shadow-modal:  0 20px 40px -8px rgb(0 0 0 / .18), 0 8px 16px -4px rgb(0 0 0 / .10);
+
+  /* ── Animations ────────────────────────────────────────────────────────── */
+  --animate-fade-in:    fade-in 0.2s var(--ease-out);
+  --animate-slide-up:   slide-up 0.25s var(--ease-out);
+  --animate-slide-down: slide-down 0.25s var(--ease-out);
+
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+  @keyframes slide-up {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0);   }
+  }
+  @keyframes slide-down {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: translateY(0);    }
+  }
+
+  /* ── Breakpoints ───────────────────────────────────────────────────────── */
+  --breakpoint-sm:  40rem;
+  --breakpoint-md:  48rem;
+  --breakpoint-lg:  64rem;
+  --breakpoint-xl:  80rem;
+  --breakpoint-2xl: 96rem;
+}
+
+/* ── Dark mode ───────────────────────────────────────────────────────────── */
+@media (prefers-color-scheme: dark) {
+  @theme {
+    --color-background: var(--color-neutral-950);
+    --color-foreground: var(--color-neutral-50);
+    --color-muted:      var(--color-neutral-900);
+    --color-muted-fg:   var(--color-neutral-400);
+    --color-border:     var(--color-neutral-800);
+    --color-input:      var(--color-neutral-800);
+    --color-card:       var(--color-neutral-900);
+    --color-card-fg:    var(--color-neutral-50);
+  }
+}

@@ -8,23 +8,29 @@
     "start": "next start",
     "lint": "eslint",
     "lint:fix": "eslint --fix",
-    "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format": "prettier --write ../../Desktop/vendo-fe-222177679134",
+    "format:check": "prettier --check ../../Desktop/vendo-fe-222177679134"
   },
   "dependencies": {
     "@reduxjs/toolkit": "^2.11.2",
     "@tanstack/react-query": "^5.100.9",
+    "clsx": "^2.1.1",
+    "embla-carousel-autoplay": "^8.6.0",
+    "embla-carousel-react": "^8.6.0",
     "formik": "^2.4.9",
     "i18next": "^26.0.10",
     "js-cookie": "^3.0.5",
+    "lottie-react": "^2.4.1",
     "next": "16.2.6",
     "next-i18next": "^16.0.6",
     "react": "19.2.4",
     "react-dom": "19.2.4",
+    "react-hot-toast": "^2.6.0",
     "react-i18next": "^17.0.7",
     "react-redux": "^9.2.0",
     "server-only": "^0.0.1",
     "swiper": "^12.1.4",
+    "tailwind-merge": "^3.6.0",
     "yup": "^1.7.1"
   },
   "devDependencies": {

@@ -1,0 +1,6 @@
+export { makeStore } from "./store"
+export type { AppStore, RootState, AppDispatch } from "./store"
+export type { AppThunk } from "./interfaces"
+export { useAppDispatch, useAppSelector, useAppStore } from "./hooks/default"
+export { useActions } from "./hooks/useActions"
+export { counterActions } from "./modules/slices"

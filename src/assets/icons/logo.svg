@@ -1,0 +1,16 @@
+<svg width="82" height="80" viewBox="0 0 82 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logo-gradient-1" x1="18.8681" y1="21.1084" x2="33.0673" y2="67.5046" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FD1FF"/>
+      <stop offset="0.25" stop-color="#52B0FF"/>
+      <stop offset="1" stop-color="#0055FF"/>
+    </linearGradient>
+    <linearGradient id="logo-gradient-2" x1="45.7499" y1="64.5672" x2="68.2162" y2="29.6573" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FD1FF"/>
+      <stop offset="0.25" stop-color="#52B0FF"/>
+      <stop offset="1" stop-color="#0055FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M14.4635 10.6138L2.34375 32.0052C2.34375 32.0052 19.9717 61.8166 21.9398 64.5071C23.908 67.1958 24.9979 67.6249 31.2036 67.7115C37.4092 67.7981 53.3021 67.6384 53.3021 67.6384C53.3021 67.6384 46.8672 63.9933 40.1895 53.3389C33.5156 42.6846 14.4635 10.6138 14.4635 10.6138Z" fill="url(#logo-gradient-1)"/>
+  <path d="M67.7843 10.4082L80.0187 31.8324C80.0187 31.8324 62.4316 61.8035 60.4654 64.5094C58.4992 67.2154 57.4073 67.6234 51.1803 67.7562C35.8333 68.0814 29.0312 67.6599 29.0312 67.6599C29.0312 67.6599 35.4506 64.0783 42.1147 53.3662C48.7751 42.6601 67.7631 10.4461 67.7843 10.4102C67.7848 10.4093 67.7843 10.4092 67.7843 10.4082Z" fill="url(#logo-gradient-2)"/>
+</svg>

@@ -1,0 +1,1 @@
+export { FooterFeature } from "./FooterFeature"
