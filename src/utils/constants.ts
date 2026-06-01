@@ -1,0 +1,1 @@
+export { SIGNUP_OTP_LENGTH } from '@/common/constants/constant';

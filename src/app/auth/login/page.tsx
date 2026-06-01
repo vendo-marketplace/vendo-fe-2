@@ -11,6 +11,7 @@ import { Button, Input, Label, PasswordInput, Tabs } from '@/shared/ui';
 import { setAuthTokens } from '@/utils/auth-helpers';
 import { handleApiError } from '@/utils/error-handler';
 import toast from 'react-hot-toast';
+import Link from "next/link"
 
 interface LoginFormValues {
   email: string;
@@ -82,12 +83,13 @@ export default function LoginPage() {
               className="mt-5"
             />
 
-            <button
-              type="button"
-              className="font-mazzard mt-3 text-left text-sm font-medium text-brand-600 hover:text-brand-700"
+            <Link
+              href={paths.auth.forgotPassword}
+              className="font-mazzard mt-3 text-sm font-medium text-brand-600"
             >
               Забули пароль?
-            </button>
+            </Link>
+
 
             <Button
               type="submit"

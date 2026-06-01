@@ -3,7 +3,7 @@ import type { NextRequest } from "next/server"
 import { NextResponse } from "next/server"
 import { defaultLocale, prefixedLocales } from "@/i18n/config"
 
-const localeFreePrefixes = ["/auth", "/catalog", "/dashboard", "/api"]
+const localeFreePrefixes = ["/auth", "/auth-forgot-password", "/catalog", "/dashboard", "/api"]
 
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl
